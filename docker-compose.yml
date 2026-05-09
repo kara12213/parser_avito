@@ -1,0 +1,10 @@
+services:
+  avito-monitor-bot:
+    build: .
+    container_name: avito-monitor-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
